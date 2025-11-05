@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Blog</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <h1>My Blog</h1>
+        <div class="nav-links">
+            <a href="#post1">Post 1</a>
+            <a href="#post2">Post 2</a>
+            <a href="#post3">Post 3</a>
+        </div>
+    </nav>
+
+    <main>
+        <article id="post1" class="post">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=400&fit=crop" alt="Web Development">
+            <div class="post-content">
+                <h2>Getting Started with Web Development</h2>
+                <p class="date">Published on November 1, 2025</p>
+                <p>Web development is an exciting journey that opens doors to endless possibilities. Whether you're building a personal blog or a complex web application, understanding the fundamentals is crucial.</p>
+                <p>HTML provides the structure, CSS adds the styling, and JavaScript brings interactivity. Together, these three technologies form the foundation of modern web development. Start with simple projects and gradually increase complexity as you learn.</p>
+                <p>The key to mastering web development is consistent practice and staying updated with new technologies and best practices in the industry.</p>
+            </div>
+            <div class="comments-section">
+                <h3>Comments</h3>
+                <form class="comment-form" data-post="post1">
+                    <input type="text" placeholder="Your Name" required>
+                    <textarea placeholder="Your Comment" required></textarea>
+                    <button type="submit">Post Comment</button>
+                </form>
+                <div class="comments-list"></div>
+            </div>
+        </article>
+
+        <article id="post2" class="post">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=400&fit=crop" alt="Minimal Design">
+            <div class="post-content">
+                <h2>The Art of Minimal Design</h2>
+                <p class="date">Published on November 3, 2025</p>
+                <p>Minimal design is not about using less, it's about using just enough. Every element should serve a purpose and contribute to the overall user experience.</p>
+                <p>Clean layouts with plenty of white space help users focus on what matters most. Choose a limited color palette and stick to it throughout your design. Typography plays a crucial role in minimal design - select fonts that are readable and complement each other.</p>
+                <p>Remember, simplicity is the ultimate sophistication. A minimal design doesn't mean boring; it means intentional and purposeful.</p>
+            </div>
+            <div class="comments-section">
+                <h3>Comments</h3>
+                <form class="comment-form" data-post="post2">
+                    <input type="text" placeholder="Your Name" required>
+                    <textarea placeholder="Your Comment" required></textarea>
+                    <button type="submit">Post Comment</button>
+                </form>
+                <div class="comments-list"></div>
+            </div>
+        </article>
+
+        <article id="post3" class="post">
+            <img src="https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=800&h=400&fit=crop" alt="JavaScript Code">
+            <div class="post-content">
+                <h2>JavaScript Best Practices</h2>
+                <p class="date">Published on November 5, 2025</p>
+                <p>Writing clean JavaScript code is essential for maintainability and collaboration. Use meaningful variable names that clearly describe what they contain. Keep functions small and focused on a single task.</p>
+                <p>Modern JavaScript offers many powerful features like arrow functions, destructuring, and template literals. Embrace these features to write more concise and readable code.</p>
+                <p>Always validate user input, handle errors gracefully, and comment your code when necessary. These practices will make you a better developer and your code easier to understand.</p>
+            </div>
+            <div class="comments-section">
+                <h3>Comments</h3>
+                <form class="comment-form" data-post="post3">
+                    <input type="text" placeholder="Your Name" required>
+                    <textarea placeholder="Your Comment" required></textarea>
+                    <button type="submit">Post Comment</button>
+                </form>
+                <div class="comments-list"></div>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 My Blog. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
